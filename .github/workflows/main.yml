@@ -13,7 +13,7 @@ java-version: '17'
 distribution: 'temurin'
 cache: gradle
 - name: Grant execute permission for gradlew
-run: chmod +x gradlew
+run:chmod +x gradlew
 - name: Build with Gradle
 run: ./gradlew assembleDebug
 - name: Upload APK
